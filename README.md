@@ -1,16 +1,8 @@
 <div align="center">
 
-```
-██╗   ██╗██╗███╗   ██╗███████╗███████╗██╗
-██║   ██║██║████╗  ██║██╔════╝██╔════╝██║
-██║   ██║██║██╔██╗ ██║█████╗  █████╗  ██║
-╚██╗ ██╔╝██║██║╚██╗██║██╔══╝  ██╔══╝  ██║
- ╚████╔╝ ██║██║ ╚████║███████╗███████╗███████╗
-  ╚═══╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚══════╝╚══════╝
-```
+# Vathaluru Vineel Reddy
 
-### `> Vathaluru Vineel Reddy`  
-**`CS Undergrad @ LPU · AI/ML Builder · Problem Solver`**
+### CS Undergrad @ LPU &nbsp;·&nbsp; AI/ML Builder &nbsp;·&nbsp; Problem Solver
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vineelreddy21-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/vineelreddy21)
 [![GitHub](https://img.shields.io/badge/GitHub-vineelreddy1-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vineelreddy1)
@@ -108,16 +100,16 @@ print(me.life_motto())
 ---
 
 <details>
-<summary><b>📊 Process Monitoring Dashboard</b> &nbsp;|&nbsp; Oct–Nov 2024</summary>
+<summary><b>🎬 Movie Recommender System</b> &nbsp;|&nbsp; 2025</summary>
 <br>
 
-> *Because real-time visibility beats "I think it's working."*
+> *Because "what to watch next?" deserves a smarter answer.*
 
-- 🖥️ Built an **interactive dashboard** for real-time critical process tracking
-- 🔗 Integrated multi-source data with visualization tools & automated alerting
-- ⚡ Enabled faster decisions with live, customizable process metrics for stakeholders
+- 🎯 Built a content-based **movie recommendation engine** using cosine similarity on movie metadata
+- 🧠 Applied **NLP techniques** (vectorization, stemming) to process genres, cast, crew & keywords
+- 🖥️ Deployed an interactive **Streamlit web app** with a clean UI for real-time personalized suggestions
 
-**Stack:** `Python` `Data Visualization` `Dashboard Tools`
+**Stack:** `Python` `Pandas` `Scikit-learn` `NLP` `Streamlit`
 
 [![Repo](https://img.shields.io/badge/View%20on-GitHub-181717?style=flat-square&logo=github)](https://github.com/vineelreddy1)
 
